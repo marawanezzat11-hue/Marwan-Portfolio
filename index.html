@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marwan Ezzat | SOC Analyst</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#home" class="logo">ME</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" id="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Animated Background -->
+  <canvas id="bg"></canvas>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="image-wrapper">
+        <img src="Assets/Marwan_Profile_Photo.png" alt="Marwan Ezzat" class="profile-img">
+        <div class="image-ring"></div>
+      </div>
+      <h1>Marwan <span class="gradient-text">Ezzat</span></h1>
+      <p class="subtitle">
+        <span class="typing-text">Cyber Security Engineer | SOC Analyst | Network Defense</span>
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-content">
+        <p class="about-text">
+          Cybersecurity Engineer with a strong foundation in network security, threat detection, and vulnerability assessment.
+          Experienced in SOC operations, including monitoring, analyzing, and responding to security incidents. Skilled in Python,
+          TCP/IP protocols, and core security concepts such as the CIA Triad and access control. Gained hands-on experience
+          through internships and CEH training in penetration testing, network scanning, and web application security. Passionate
+          about protecting systems, identifying threats, and continuously enhancing cybersecurity expertise in dynamic
+          environments.
+        </p>
+        
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      <div class="skills-grid">
+        
+        <!-- Cyber Security -->
+        <div class="skill-card">
+          <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Cyber Security & SOC</h4>
+          <div class="skill">
+            <label>SIEM (Elastic Stack)</label>
+            <div class="bar"><span style="width:75%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Log Analysis (Sysmon/Windows)</label>
+            <div class="bar"><span style="width:70%"></span></div>
+          </div>
+          <div class="skill">
+            <label>MITRE ATT&CK Mapping</label>
+            <div class="bar"><span style="width:65%"></span></div>
+          </div>
+        </div>
+
+        <!-- Networking -->
+        <div class="skill-card">
+          <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+          <h4>Networking</h4>
+          <div class="skill">
+            <label>TCP/IP, DNS, DHCP</label>
+            <div class="bar"><span style="width:85%"></span></div>
+          </div>
+          <div class="skill">
+            <label>OSPF & Routing</label>
+            <div class="bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Cisco Packet Tracer</label>
+            <div class="bar"><span style="width:90%"></span></div>
+          </div>
+        </div>
+
+        <!-- System Admin -->
+        <div class="skill-card">
+          <div class="card-icon"><i class="fas fa-server"></i></div>
+          <h4>System Administration</h4>
+          <div class="skill">
+            <label>Windows Event Logging</label>
+            <div class="bar"><span style="width:85%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Sysmon & Winlogbeat</label>
+            <div class="bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Kibana Dashboards</label>
+            <div class="bar"><span style="width:75%"></span></div>
+          </div>
+        </div>
+
+        <!-- Programming -->
+        <div class="skill-card">
+          <div class="card-icon"><i class="fas fa-code"></i></div>
+          <h4>Programming</h4>
+          <div class="skill">
+            <label>Python</label>
+            <div class="bar"><span style="width:70%"></span></div>
+          </div>
+          <div class="skill">
+            <label>HTML, CSS, JavaScript</label>
+            <div class="bar"><span style="width:65%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Flask / Django</label>
+            <div class="bar"><span style="width:55%"></span></div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-card">
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+          <h4>Soft Skills</h4>
+          <div class="skill">
+            <label>Critical Thinking</label>
+            <div class="bar"><span style="width:85%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Communication</label>
+            <div class="bar"><span style="width:80%"></span></div>
+          </div>
+          <div class="skill">
+            <label>Continuous Learning</label>
+            <div class="bar"><span style="width:90%"></span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+<section id="projects" class="section projects">
+  <div class="container">
+
+    <h2 class="section-title">
+      My <span class="accent">Projects</span>
+    </h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-shield-virus"></i>
+        </div>
+        <h4>SOC Lab Environment</h4>
+        <p>Hands-on SOC lab with SIEM, logs, and detection workflows.</p>
+        <a href="project-soc-lab.html" class="btn btn-sm">View Details</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-bug"></i>
+        </div>
+        <h4>MITRE ATT&CK Mapping</h4>
+        <p>Mapping real attack techniques to MITRE ATT&CK framework.</p>
+        <a href="project-mitre-mapping.html" class="btn btn-sm">View Details</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-radar"></i>
+        </div>
+        <h4>IOC Monitoring</h4>
+        <p>Detection and monitoring of indicators of compromise.</p>
+        <a href="project-ioc-monitoring.html" class="btn btn-sm">View Details</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-search-dollar"></i>
+        </div>
+        <h4>Threat Intelligence</h4>
+        <p>Automated enrichment of IOCs using threat intel sources.</p>
+        <a href="project-ti-enrichment.html" class="btn btn-sm">View Details</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-icon">
+          <i class="fas fa-user-lock"></i>
+        </div>
+        <h4>Brute Force Detection</h4>
+        <p>Detecting brute-force attacks using logs and correlation.</p>
+        <a href="project-bruteforce.html" class="btn btn-sm">View Details</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2 class="section-title">Certifi<span class="accent">cations</span></h2>
+      <div class="cert-grid">
+        
+        <a href="Assets/certificates/iti.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/iti.jpg" alt="ITI Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+        <a href="Assets/certificates/iti.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/NTI.jpg" alt="NTI Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+        
+        <a href="Assets/certificates/tuya.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/tuya.jpg" alt="Tuya Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+        
+        <a href="Assets/certificates/cisco.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/cisco.jpg" alt="Cisco Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+        
+        <a href="Assets/certificates/ctiga.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/ctiga.jpg" alt="CTIGA Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+        
+        <a href="Assets/certificates/alx.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/alx.jpg" alt="ALX Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+        
+        <a href="Assets/certificates/capmas.jpg" target="_blank" class="cert-card">
+          <img src="Assets/certificates/capmas.jpg" alt="CAPMAS Certificate">
+          <div class="cert-overlay"><i class="fas fa-external-link-alt"></i></div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="section">
+    <div class="container">
+      <h2 class="section-title">Courses & <span class="accent">Training</span></h2>
+      <p class="section-desc"></p>
+      
+      <div class="courses-grid">
+        
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-globe"></i></div>
+          <h4>CCNA (200-301)</h4>
+          <p>Networking fundamentals, routing, switching, and IP services.</p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-lock"></i></div>
+          <h4>CCNA Security</h4>
+          <p>Network security concepts, firewalling, and threat mitigation.</p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-user-secret"></i></div>
+          <h4>Certified Ethical Hacking</h4>
+          <p>Offensive security techniques, attack vectors, and penetration testing.</p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-shield-halved"></i></div>
+          <h4>Intro to Cyber Security</h4>
+          <p>Cyber threats, defenses, and security best practices.</p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-window-maximize"></i></div>
+          <h4>MCSA</h4>
+          <p>Windows Server administration and Active Directory.</p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-lock-open"></i></div>
+          <h4>CompTIA Security+</h4>
+          <p>Security operations, risk management, and incident response.</p>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon"><i class="fas fa-wifi"></i></div>
+          <h4>CompTIA Network+</h4>
+          <p>Network technologies, configuration, and troubleshooting.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      
+      <div class="contact-card">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span class="label">Email</span>
+              <a href="mailto:marawan.ezzat.11@gmail.com">marawan.ezzat.11@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <span class="label">Phone</span>
+              <a href="tel:+201120083119">+20 1120083119</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:marawan.ezzat.11@gmail.com" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Email Me
+          </a>
+          <a href="https://wa.me/201120083119" target="_blank" class="btn btn-outline">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </a>
+          <a href="https://www.linkedin.com/in/marwan-ezzat-mohamed-7479781a4/" target="_blank" class="btn btn-outline">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="Assets/Marwan_Ezzat_CV.pdf" target="_blank" class="btn btn-outline">
+            <i class="fas fa-file-pdf"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Marwan Ezzat. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
